@@ -82,8 +82,8 @@ resolvectl query tr.rbxcdn.com
 When broken, you'll see only the CNAME pointer with no IP addresses (or nothing / `NXDOMAIN`).
 When working — a list of IP addresses.
 
-> 💡 You can also check another Roblox domain: `getent hosts rbxcdn.com` or
-> `getent hosts trns1.rbxcdn.com`. If all three are empty — the diagnosis is confirmed.
+> 💡 You can also check the chain's final domain: `getent hosts trns1.rbxcdn.com`.
+> If it's empty too — the diagnosis is confirmed.
 
 ---
 
